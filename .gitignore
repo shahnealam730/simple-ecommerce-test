@@ -1,0 +1,9 @@
+# Node modules
+node_modules/
+
+# build artifacts
+dist/
+.vite/
+
+# environment
+.env
